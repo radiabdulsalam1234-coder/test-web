@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fdf6ee;
+}
+
+header {
+    background: #d97706;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ffe7c2;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background: #d97706;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: block;
+    }
+}
